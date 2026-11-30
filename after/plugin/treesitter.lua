@@ -6,6 +6,7 @@ require'nvim-treesitter'.setup {
     "rust",
     "toml",
     "html",
+    "gdscript",
     "css",
     "scss",
     "cpp",
@@ -18,7 +19,6 @@ require'nvim-treesitter'.setup {
     "lua",
     "vim",
     "vimdoc",
-    "zig"
-
+    "zig",
   }
 }

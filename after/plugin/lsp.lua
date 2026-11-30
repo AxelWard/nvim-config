@@ -19,3 +19,25 @@ cmp.setup({
   },
   mapping = cmp_mappings
 })
+
+local project_library_path = vim.env.NVM_INC 
+print(project_library_path)
+local cmd = {"ngserver", "--stdio", "--tsProbeLocations", project_library_path , "--ngProbeLocations", project_library_path}
+
+vim.lsp.config('angularls', {
+  cmd = cmd,
+})
+
+vim.lsp.config('zls', {
+  cmd = { '/home/axel/packages/zls/zig-out/bin/zls' },
+  filetypes = { 'zig' },
+  root_markers = { 'build.zig' }
+})
+
+vim.lsp.enable("angularls")
+vim.lsp.enable("ts_ls")
+vim.lsp.enable("zls")
+vim.lsp.enable("csharp_ls")
+vim.lsp.enable("gdscript")
+vim.lsp.enable("clangd")
+vim.lsp.enable("gopls")
